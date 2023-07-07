@@ -1,1 +1,0 @@
-This project is an educational project for learning the C language.
