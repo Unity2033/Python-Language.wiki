@@ -10,7 +10,6 @@
 ```
 void main( )
 {
-<span style="color:red"> 글씨색 변경 </span>
     int variable;
 }
 ```
