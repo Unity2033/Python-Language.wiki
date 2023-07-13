@@ -6,3 +6,10 @@
 - The memory space of a variable changes each time a program is run, and if there are multiple variables, each has its own memory space.
 - A value stored in memory can be referred to as a memory space, and to create a variable, you must first declare a data type specifying the size of the
   memory space.
+
+```
+void main( )
+{
+    int variable;
+}
+```
